@@ -14,6 +14,6 @@ We designed an object that is juxtaposed with the smart phones, computers and di
 
 We used p5 to detect the word "hey" ([the code](https://github.com/gl1593/CriticalObjects/blob/master/detectHey)). We designed the pot with three layers: the laptop, the circuit and the soil. We made prototypes [with cardboard](https://github.com/gl1593/CriticalObjects/blob/master/IMG_20200221_141230.jpg) before making the pot.
 ![](https://github.com/gl1593/CriticalObjects/blob/master/IMG_20200223_165023.jpg)
-Working video: <iframe src="https://player.vimeo.com/video/393343741" width="640" height="360" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+Working video: <video src="video.mp4" width="320" height="200" controls preload><source src="https://player.vimeo.com/video/393343741"></source></video>
 
 Further improvements to make would be minimizing the size of the pot using Raspberry Pi, and triggering with more detailed word detection then just "hey". The flower more precisely calculating where the sound is coming from would intensify the impact. It would be interesting to create a room designed with several plants and they all turn to the user once they hear any talk.
