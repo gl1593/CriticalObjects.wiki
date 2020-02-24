@@ -12,3 +12,4 @@ Our topic originated from more and more omnipresent AI Virtual Assistants such a
 
 We designed an object that is juxtaposed with the smart phones, computers and digital devices that we talk to: a plant. When you talk to your smart devices this flower will turn towards you to also listen your command. In the beginning, you might be amused to see a plant move towards you. However, once you realize that something plain as a plant is not just turning, but turning when you're giving commands to your VA, you would reconsider the extent of surveillance in your life. 
 
+We used p5 to detect the word "hey" ([the code](https://github.com/gl1593/CriticalObjects/blob/master/detectHey)). We designed the pot with three layers: the laptop, the circuit and the soil. We made prototypes with cardboard before making the pot.
