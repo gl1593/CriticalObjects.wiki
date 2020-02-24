@@ -17,3 +17,8 @@ We used p5 to detect the word "hey" ([the code](https://github.com/gl1593/Critic
 Working video: https://vimeo.com/393343741
 
 Further improvements to make would be minimizing the size of the pot using Raspberry Pi, and triggering with more detailed word detection then just "hey". The flower more precisely calculating where the sound is coming from would intensify the impact. It would be interesting to create a room designed with several plants and they all turn to the user once they hear any talk.
+
+
+***
+
+We received feedback that it states a comment but how it criticizes the surveillance is less clear. I think we were not thinking of what exactly the conversation started by this object would be. We want people to talk about whether it is okay to have surveillance without the user knowing, we could develop the sense of surveillance beyond the flower turning towards the user. More indication that detailed information is noted by the object could be one way.
