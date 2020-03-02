@@ -2,4 +2,4 @@
 
 **Device:** Hyperbole (exaggeration)
 
-**Mood:** 
+**Mood:** Surprise
