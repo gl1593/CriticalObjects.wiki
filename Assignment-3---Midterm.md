@@ -1,4 +1,4 @@
-**Topic:** Disability Tax ([cost of disability](https://gay.medium.com/the-cost-of-accessibility-fba3b2592048))
+**Topic:** Ability Tax ([cost of disability](https://gay.medium.com/the-cost-of-accessibility-fba3b2592048))
 
 **Device:** Repetition 
 
@@ -22,3 +22,12 @@ I tested with the button, IR sensor and arduino's built in led for the technical
 
 and assembled the button switch and added an external led.
 ![](https://github.com/gl1593/CriticalObjects/blob/master/IMG_20200308_173653.jpg)
+
+
+------------Pin-up Session
+
+During the pin-up session, I received few feedbacks. 
+
+The first one that I applied to the object was using snap switch instead of IR sensor. Snap switches are used for vending machines, and easier to detect the movement of coins. 
+
+The second one that I applied is that having too many interactions might be confusing or distracting for the user. Originally, I decided on the form of the object as a reference to usual switch adapted toys. However, such reference will be unfamiliar with a user that has never seen a switch adapted toy. Therefore, I changed the usage of the switch as optional. Those who already know how switch adapted toy can plug in the switch to the object and see the usual interaction between the switch and the toy. But without the switch, the only way to play the toy will be buy paying money to the object. If in an exhibition or mass produced, those who already have switches with a dc adapter--symbolized as people with disability--will be able to play the toy without paying. Anyone who doesn't--symbolized as people without disabilities, abled people--will have to pay money. This is the reverse of the reality: instead of people with disability having to pay the disability tax, only people with ability will have to pay extra for the toy.
