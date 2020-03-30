@@ -24,7 +24,9 @@ and assembled the button switch and added an external led.
 ![](https://github.com/gl1593/CriticalObjects/blob/master/IMG_20200308_173653.jpg)
 
 
-------------Pin-up Session
+
+***
+Post PIN-UP Session
 
 During the pin-up session, I received few feedbacks. 
 
