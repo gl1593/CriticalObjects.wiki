@@ -26,7 +26,7 @@ and assembled the button switch and added an external led.
 
 
 ***
-Post PIN-UP Session
+**Post PIN-UP Session**
 
 During the pin-up session, I received few feedbacks. 
 
