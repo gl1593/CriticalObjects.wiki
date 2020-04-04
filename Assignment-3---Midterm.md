@@ -4,8 +4,7 @@
 
 **Mood:** Frustration
 
-**Working Demo**
-video: [https://vimeo.com/404045952](https://vimeo.com/404045952)
+**Working Demo**: [https://vimeo.com/404045952](https://vimeo.com/404045952)
 
 
 [The article](https://gay.medium.com/the-cost-of-accessibility-fba3b2592048) talks about additional costs people with disability have to pay with examples of fixing shoes or using public transportation as a wheelchair user. There are many other areas of where a person with disability have to pay extra. One example is keyguards, which is a simple acrylic pad that fits over the keyboard so that people with fine motor disability can press only one key at once, that are [103 dollars](http://www.shopbrodart.com/Library-Equipment/Audio-Visual-Equipment/Assistive-Technology/_/Ablenet-Keyguard-with-Function-Key/?gclid=EAIaIQobChMIteW6n-6L6AIVBL3ICh1PpgUJEAQYDCABEgJq8_D_BwE) when a simple keyboard from Amazon would be [13 dollars](https://www.amazon.com/SR-Keyboard-Multimedia-Computer-Laptop/dp/B01IQL2VCE/ref=asc_df_B01IQL2VCE/?tag=hyprod-20&linkCode=df0&hvadid=309751315916&hvpos=&hvnetw=g&hvrand=1946364391845358044&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9004338&hvtargid=pla-566987575660&psc=1&tag=&ref=&adgrpid=67183599252&hvpone=&hvptwo=&hvadid=309751315916&hvpos=&hvnetw=g&hvrand=1946364391845358044&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9004338&hvtargid=pla-566987575660). Pickup service in New York for people with disabilities is a great resource, but it is a shared service, so a user going from Brookyln to Manhatten might have to go through Queens and Jersey before getting to their destination. If the elevator of the apartment broke down and a wheelchair user wants to leave the apartment, they would have to call the ambulette service. 
