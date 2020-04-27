@@ -7,6 +7,8 @@ As the [abc.net article](https://www.abc.net.au/news/health/2017-09-30/menstrual
 ![](https://github.com/gl1593/CriticalObjects/blob/master/WeChat%20Image_20200427152210.jpg)
 The object would be an accessory attached onto a belt. It would be the size of a uterus and outlining where the uterus is located in a woman's body. The arduino, probably a sewable one, would be placed at the back of the belt. 
 
+
+
 ![](https://github.com/gl1593/CriticalObjects/blob/master/WeChat%20Image_20200427152201.jpg)
 The accessory would be clippable to the belt buckle, so that the user is able to choose wearing it. The lights on the accessory would be illustrating the menstrual cycle of the user and the color of the light would be indicating what the cycle is. 
 
