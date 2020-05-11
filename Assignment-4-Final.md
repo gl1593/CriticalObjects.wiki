@@ -8,9 +8,13 @@ As the [abc.net article](https://www.abc.net.au/news/health/2017-09-30/menstrual
 The object would be an accessory attached onto a belt. It would be the size of a uterus and outlining where the uterus is located in a woman's body. The arduino, probably a sewable one, would be placed at the back of the belt. <br> <br>
 
 ![](https://github.com/gl1593/CriticalObjects/blob/master/WeChat%20Image_20200427152201.jpg)
-The accessory would be clippable to the belt buckle, so that the user is able to choose wearing it. The lights on the accessory would be illustrating the menstrual cycle of the user and the color of the light would be indicating what the cycle is. 
+The accessory would be clippable to the belt buckle, so that the user is able to choose wearing it. The lights on the accessory would be illustrating the menstrual cycle of the user and the color of the light would be indicating what the cycle is. <br> <br>
 
-The questions still lingering about this proeject are: 1) Is this a way to make menstruation empowering for women? 2) Is showcase of menstrual cycle bring embrassment and burden for the user? 
+***
+
+![](https://github.com/gl1593/CriticalObjects/blob/master/photolibrary_rf_photo_of_birth_control_pills.jpg)
+<br> <br> The overall form of the object is referring to birth control pills, which are shaped in a circle and have a hand in the middle to indicate where the user is in the cycle. I used a neopixel wheel consisted of 24 pixels and there is a controller in the middle which the user can decide how much information about their menstrual cycle to reveal. The size of the neopixel wheel was chosen to closely resemble the actual size of the uterus which is 1.5~2 inches by 3~4 inches. The object can be attached to the buckle of the belt and would place at where the user's uterus would be. By having extensions from the buckle the object feels less like a fashion item and brings more focus to the intentional positioning of it. 
+
 
 
 https://www.youtube.com/watch?v=WOi2Bwvp6hw
