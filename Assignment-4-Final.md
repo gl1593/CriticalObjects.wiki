@@ -13,8 +13,11 @@ The accessory would be clippable to the belt buckle, so that the user is able to
 ***
 
 ![](https://github.com/gl1593/CriticalObjects/blob/master/photolibrary_rf_photo_of_birth_control_pills.jpg)
-<br> <br> The overall form of the object is referring to birth control pills, which are shaped in a circle and have a hand in the middle to indicate where the user is in the cycle. I used a neopixel wheel consisted of 24 pixels and there is a controller in the middle which the user can decide how much information about their menstrual cycle to reveal. The size of the neopixel wheel was chosen to closely resemble the actual size of the uterus which is 1.5~2 inches by 3~4 inches. The object can be attached to the buckle of the belt and would place at where the user's uterus would be. By having extensions from the buckle the object feels less like a fashion item and brings more focus to the intentional positioning of it. 
+<br> <br> The overall form of the object is referring to birth control pills, which are shaped in a circle and have a hand in the middle to indicate where the user is in the cycle. I used a neopixel wheel consisted of 24 pixels and there is a controller in the middle which the user can decide how much information about their menstrual cycle to reveal. There are four options: full cycle, only ovulation cycle, only menstruation cycle, and only mood. The size of the neopixel wheel was chosen to closely resemble the actual size of the uterus which is 1.5-2 inches by 3-4 inches. The object can be attached to the buckle of the belt and would place at where the user's uterus would be. By having extensions from the buckle the object feels less like a fashion item and brings more focus to the intentional positioning of it. 
+<br> <br>
+![](https://github.com/gl1593/CriticalObjects/blob/master/IMG_3797.jpg)
 
+<br> <br>
 
 
 https://www.youtube.com/watch?v=WOi2Bwvp6hw
