@@ -18,7 +18,7 @@ The accessory would be clippable to the belt buckle, so that the user is able to
 ![](https://github.com/gl1593/CriticalObjects/blob/master/IMG_3797.jpg)
 
 <br> <br>
+![](https://github.com/gl1593/CriticalObjects/blob/master/colors.jpg)
+<br> <br> The colors of the neopixels indicate the cycle women would go through. As each day passes, the object shows how far in the whole cycle the user is, and then show a certain pattern that demonstrates the physical and emotional state.  Menstruation is represented by red, referring to both the blood and menstrual pain. The pattern is a flashing red light with full brightness. As [this video](https://www.youtube.com/watch?v=WOi2Bwvp6hw) illustrates, usually women are in their best hormonal state when menstruation is over. Therefore, the period between menstruation and ovulation is represented by green and cheerful, lively twinkling lights. The ovulation period is represented by blue lights and slow, calming pattern. The period after ovulation until menstruation has decrease in estrogen and have intense PMS for some women. It is also a period of expecting menstruation, so the light is colored yellow and flashes fast like a warning light.
 
-
-https://www.youtube.com/watch?v=WOi2Bwvp6hw
-https://www.youtube.com/watch?v=hc-mEXEumy0
+For now, the neopixel is a work-like prototype but the rest of the object (controller, belt attachment, etc) is looks-like prototype. I used adafruit flora to be able to sew it when I complete the object and I plan to use conductive thread to make the object more easily wearable.
